@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Invitaciones web elegantes, interactivas y personalizadas para bodas y eventos destino en Tarija. Un atelier creativo por Nicole Márquez." />
+  <meta name="theme-color" content="#FAF6EF" />
+  <title>Atelier NM · Invitaciones Web de Autor — Nicole Márquez</title>
+
+  <!-- ============ TIPOGRAFÍAS ============ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Italiana&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- ============ ESTILOS ============ -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============================================
+       NAVBAR — Barra superior con logo y menú
+       ============================================ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="nav__brand" aria-label="Inicio">
+        <span class="nav__monogram">NM</span>
+        <span class="nav__name">Nicole Márquez <em>· Atelier</em></span>
+      </a>
+
+      <nav class="nav__links" id="navLinks">
+        <a href="#experiencia">La Experiencia</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#paquetes">Paquetes</a>
+        <a href="#estilos">Estilos</a>
+        <a href="#faq">Preguntas</a>
+        <a href="#contacto" class="nav__cta">Reservar</a>
+      </nav>
+
+      <button class="nav__burger" id="navBurger" aria-label="Menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+
+  <!-- ============================================
+       HERO — Presentación principal
+       ============================================ -->
+  <section class="hero" id="top">
+    <div class="hero__media" aria-hidden="true">
+      <!-- Reemplazar esta imagen por la foto que prefiera Nicole -->
+      <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1800&q=80" alt="" />
+      <div class="hero__overlay"></div>
+    </div>
+
+    <div class="hero__content">
+      <span class="eyebrow light">Invitaciones Web de Autor · Tarija, Bolivia</span>
+
+      <h1 class="hero__title">
+        <span class="line">La primera emoción</span>
+        <span class="line italic">de tu boda</span>
+        <span class="line">comienza aquí.</span>
+      </h1>
+
+      <p class="hero__sub">
+        Creamos invitaciones web privadas, elegantes e interactivas que envuelven a tus invitados
+        desde el primer mensaje. Una pieza editorial digital, hecha a la medida de tu historia.
+      </p>
+
+      <div class="hero__ctas">
+        <a href="#contacto" class="btn btn--primary">Solicitar información</a>
+        <a href="#paquetes" class="btn btn--ghost light">Ver paquetes</a>
+      </div>
+
+      <div class="hero__scroll">
+        <span></span>
+        <small>Desliza</small>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       MARQUEE — Tira decorativa con valores
+       ============================================ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Bodas destino</span><span>✦</span>
+      <span>Viñedos de Tarija</span><span>✦</span>
+      <span>Diseño editorial</span><span>✦</span>
+      <span>Invitaciones de autor</span><span>✦</span>
+      <span>Experiencia memorable</span><span>✦</span>
+      <span>Bodas destino</span><span>✦</span>
+      <span>Viñedos de Tarija</span><span>✦</span>
+      <span>Diseño editorial</span><span>✦</span>
+      <span>Invitaciones de autor</span><span>✦</span>
+      <span>Experiencia memorable</span><span>✦</span>
+    </div>
+  </div>
+
+
+  <!-- ============================================
+       SECCIÓN — Más que una invitación
+       ============================================ -->
+  <section class="experience" id="experiencia">
+    <div class="container two-col">
+      <div class="experience__text reveal">
+        <span class="eyebrow">Más que una invitación</span>
+        <h2 class="h-display">
+          Una página web privada, <em>diseñada como un pequeño mundo</em> para tu celebración.
+        </h2>
+        <p>
+          No es un PDF. No es una imagen estática. Es una experiencia web elegante,
+          íntima y completamente tuya, donde cada invitado encuentra la información
+          del evento reunida con claridad y estilo.
+        </p>
+        <p class="muted">
+          Cuenta regresiva, ubicación, itinerario, dress code, RSVP y galería —
+          todo en un solo lugar, con la estética cuidada que tu boda merece.
+        </p>
+        <ul class="bullet-list">
+          <li>Acceso desde cualquier celular con un enlace.</li>
+          <li>Diseño responsive, fluido y rápido.</li>
+          <li>Edición y actualizaciones durante la organización.</li>
+        </ul>
+      </div>
+
+      <div class="experience__visual reveal">
+        <!-- Simulación de una invitación web en un marco de celular -->
+        <div class="phone-frame">
+          <div class="phone-frame__screen">
+            <div class="mock">
+              <span class="mock__eyebrow">Save the date</span>
+              <h3 class="mock__names">Camila <em>&amp;</em> Mateo</h3>
+              <div class="mock__line"></div>
+              <p class="mock__date">27 · Septiembre · 2026</p>
+              <p class="mock__place">Viñedo Campos de Solana · Tarija</p>
+
+              <div class="mock__countdown" id="mockCountdown">
+                <div><strong id="mcD">128</strong><small>Días</small></div>
+                <div><strong id="mcH">06</strong><small>Hrs</small></div>
+                <div><strong id="mcM">42</strong><small>Min</small></div>
+                <div><strong id="mcS">18</strong><small>Seg</small></div>
+              </div>
+
+              <div class="mock__btn">Confirmar asistencia</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       SECCIÓN — Beneficios / Funciones
+       ============================================ -->
+  <section class="benefits" id="beneficios">
+    <div class="container">
+      <header class="section-head">
+        <span class="eyebrow">Qué incluye</span>
+        <h2 class="h-display center">
+          Pensado al detalle, <em>como una boda bien planificada.</em>
+        </h2>
+      </header>
+
+      <div class="benefits__grid">
+
+        <article class="b-card reveal">
+          <div class="b-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3 7l9-5 9 5M5 10v9h14v-9"/><path d="M9 19v-5h6v5"/></svg>
+          </div>
+          <h3>Diseño a medida</h3>
+          <p>Paleta, tipografías y estética alineadas a la identidad de tu boda.</p>
+        </article>
+
+        <article class="b-card reveal">
+          <div class="b-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>
+          </div>
+          <h3>Confirmación RSVP</h3>
+          <p>Tus invitados confirman con un toque, y tú recibes todo ordenado.</p>
+        </article>
+
+        <article class="b-card reveal">
+          <div class="b-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 22s7-7.5 7-13a7 7 0 10-14 0c0 5.5 7 13 7 13z"/><circle cx="12" cy="9" r="2.5"/></svg>
+          </div>
+          <h3>Ubicación en mapa</h3>
+          <p>Google Maps integrado para llegar al viñedo, jardín o salón sin contratiempos.</p>
+        </article>
+
+        <article class="b-card reveal">
+          <div class="b-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </div>
+          <h3>Cuenta regresiva</h3>
+          <p>Una cuenta atrás elegante que va construyendo la emoción del día.</p>
+        </article>
+
+        <article class="b-card reveal">
+          <div class="b-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+          </div>
+          <h3>Itinerario</h3>
+          <p>Ceremonia, brindis, cena y fiesta, claros y bien cronometrados.</p>
+        </article>
+
+        <article class="b-card reveal">
+          <div class="b-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M6 21V7l6-4 6 4v14"/><path d="M10 21v-6h4v6"/></svg>
+          </div>
+          <h3>Dress code</h3>
+          <p>Guía visual con paleta y sugerencias para inspirar a los invitados.</p>
+        </article>
+
+        <article class="b-card reveal">
+          <div class="b-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M3 17l5-4 4 3 4-5 5 6"/></svg>
+          </div>
+          <h3>Galería de fotos</h3>
+          <p>Una selección cuidada de la pareja o del lugar, en formato editorial.</p>
+        </article>
+
+        <article class="b-card reveal">
+          <div class="b-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M9 18V6l10-2v12"/><circle cx="6" cy="18" r="3"/><circle cx="16" cy="16" r="3"/></svg>
+          </div>
+          <h3>Música de fondo</h3>
+          <p>Un ambiente sonoro suave que acompaña la lectura de la invitación.</p>
+        </article>
+
+        <article class="b-card reveal">
+          <div class="b-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 9h18M8 3v4M16 3v4"/></svg>
+          </div>
+          <h3>Google Calendar</h3>
+          <p>Tus invitados agendan la fecha con un solo clic y no la olvidan.</p>
+        </article>
+
+        <article class="b-card reveal">
+          <div class="b-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3 9l9-6 9 6v11H3z"/><path d="M9 20v-6h6v6"/></svg>
+          </div>
+          <h3>Hospedaje sugerido</h3>
+          <p>Hoteles y recomendaciones pensadas para invitados de fuera de Tarija.</p>
+        </article>
+
+        <article class="b-card reveal">
+          <div class="b-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><path d="M13 13h3v3h-3zM17 17h3v3h-3z"/></svg>
+          </div>
+          <h3>QR personalizado</h3>
+          <p>Acceso privado por invitado con nombre, pases y número de mesa.</p>
+        </article>
+
+        <article class="b-card reveal">
+          <div class="b-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="9" cy="8" r="3"/><path d="M3 21c0-3 3-5 6-5s6 2 6 5"/><circle cx="17" cy="7" r="2"/><path d="M14 14c2-.5 6 1 6 4"/></svg>
+          </div>
+          <h3>Panel de invitados</h3>
+          <p>Gestiona confirmaciones, mesas y pases desde un solo panel privado.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       SECCIÓN — Ideal para bodas destino en Tarija
+       ============================================ -->
+  <section class="tarija">
+    <div class="container two-col reverse">
+      <div class="tarija__text reveal">
+        <span class="eyebrow">Bodas destino</span>
+        <h2 class="h-display">
+          Pensado para <em>los viñedos, jardines y atardeceres</em> de Tarija.
+        </h2>
+        <p>
+          Tarija ofrece escenarios únicos: bodegas entre hileras de vid, jardines con
+          olivos centenarios, haciendas al borde del Valle Central y atardeceres que
+          se vuelven el decorado perfecto.
+        </p>
+        <p>
+          Una invitación web cuidada acompaña esa experiencia: ayuda a tus invitados
+          a entender cómo llegar, a qué hora comienza cada momento, qué vestir y
+          dónde hospedarse —sin mensajes sueltos ni confusión.
+        </p>
+        <div class="tarija__tags">
+          <span>Viñedos</span>
+          <span>Valle de la Concepción</span>
+          <span>Haciendas</span>
+          <span>Jardines</span>
+          <span>Atardeceres</span>
+        </div>
+      </div>
+
+      <div class="tarija__media reveal">
+        <div class="tarija__frame">
+          <!-- Reemplazar imagen: viñedo, paisaje o boda al aire libre -->
+          <img src="https://images.unsplash.com/photo-1506059612708-99d6c258160e?auto=format&fit=crop&w=1400&q=80" alt="Viñedo de Tarija al atardecer" />
+        </div>
+        <div class="tarija__frame tarija__frame--small">
+          <!-- Reemplazar imagen: detalle de flores o mesa de boda -->
+          <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=900&q=80" alt="Detalle floral de una boda al aire libre" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       SECCIÓN — Paquetes
+       ============================================ -->
+  <section class="packages" id="paquetes">
+    <div class="container">
+      <header class="section-head">
+        <span class="eyebrow">Paquetes</span>
+        <h2 class="h-display center">
+          Tres experiencias <em>para tres tipos de historia.</em>
+        </h2>
+        <p class="section-head__sub">
+          Cada paquete se personaliza al estilo de tu boda. Conversemos por WhatsApp
+          para darte una cotización a medida.
+        </p>
+      </header>
+
+      <div class="pkg-grid">
+
+        <!-- Paquete Esencial -->
+        <article class="pkg reveal">
+          <header class="pkg__head">
+            <span class="pkg__tag">Paquete 01</span>
+            <h3 class="pkg__name">Esencial</h3>
+            <p class="pkg__price">Desde <em>cotización personalizada</em></p>
+            <p class="pkg__line">Ideal para bodas íntimas o eventos pequeños.</p>
+          </header>
+          <ul class="pkg__list">
+            <li>Invitación web personalizada</li>
+            <li>Fecha, hora y lugar</li>
+            <li>Cuenta regresiva elegante</li>
+            <li>Ubicación en Google Maps</li>
+            <li>Confirmación por WhatsApp</li>
+            <li>Diseño 100% responsive</li>
+          </ul>
+          <a href="#contacto" class="btn btn--outline pkg__cta" data-pkg="Esencial">Cotizar Esencial</a>
+        </article>
+
+        <!-- Paquete Premium (destacado) -->
+        <article class="pkg pkg--featured reveal">
+          <div class="pkg__badge">Más elegido</div>
+          <header class="pkg__head">
+            <span class="pkg__tag">Paquete 02</span>
+            <h3 class="pkg__name">Premium</h3>
+            <p class="pkg__price">Desde <em>cotización personalizada</em></p>
+            <p class="pkg__line">La experiencia completa para una boda memorable.</p>
+          </header>
+          <ul class="pkg__list">
+            <li>Todo lo del Paquete Esencial</li>
+            <li>Formulario RSVP</li>
+            <li>Galería de fotos editorial</li>
+            <li>Itinerario del evento</li>
+            <li>Sección de dress code</li>
+            <li>Sugerencia de regalos</li>
+            <li>Botón de Google Calendar</li>
+            <li>Hospedaje recomendado</li>
+          </ul>
+          <a href="#contacto" class="btn btn--primary pkg__cta" data-pkg="Premium">Cotizar Premium</a>
+        </article>
+
+        <!-- Paquete Signature -->
+        <article class="pkg reveal">
+          <header class="pkg__head">
+            <span class="pkg__tag">Paquete 03</span>
+            <h3 class="pkg__name">Signature</h3>
+            <p class="pkg__price">Desde <em>cotización personalizada</em></p>
+            <p class="pkg__line">Exclusivo para bodas de autor con gestión total.</p>
+          </header>
+          <ul class="pkg__list">
+            <li>Todo lo del Paquete Premium</li>
+            <li>Invitación personalizada por invitado</li>
+            <li>Número de pases por familia</li>
+            <li>Número de mesa asignada</li>
+            <li>QR de acceso privado</li>
+            <li>Panel de gestión de invitados</li>
+            <li>Exportación de confirmaciones</li>
+            <li>Diseño exclusivo y asesoría 1:1</li>
+          </ul>
+          <a href="#contacto" class="btn btn--outline pkg__cta" data-pkg="Signature">Cotizar Signature</a>
+        </article>
+
+      </div>
+
+      <p class="packages__note">
+        * Los precios se cotizan según el diseño, número de funciones y cantidad de invitados.
+      </p>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       SECCIÓN — Cómo funciona (proceso)
+       ============================================ -->
+  <section class="process">
+    <div class="container">
+      <header class="section-head">
+        <span class="eyebrow">Cómo trabajamos</span>
+        <h2 class="h-display center">
+          Un proceso <em>cuidado y sin estrés</em> para los novios.
+        </h2>
+      </header>
+
+      <ol class="steps">
+        <li class="step reveal">
+          <span class="step__num">01</span>
+          <h3>Eliges tu paquete</h3>
+          <p>Conversamos por WhatsApp y definimos el paquete y estilo que mejor representan tu boda.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__num">02</span>
+          <h3>Completas la información</h3>
+          <p>Te enviamos un formulario privado para recibir todos los detalles del evento y tus preferencias.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__num">03</span>
+          <h3>Diseñamos y revisamos</h3>
+          <p>Preparamos una propuesta personalizada y ajustamos los detalles contigo hasta que sea perfecta.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__num">04</span>
+          <h3>Recibes tu invitación</h3>
+          <p>Te entregamos el enlace listo para compartir con tus invitados desde WhatsApp o correo.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       SECCIÓN — Estilos / Demostración
+       ============================================ -->
+  <section class="styles" id="estilos">
+    <div class="container">
+      <header class="section-head">
+        <span class="eyebrow">Estilos disponibles</span>
+        <h2 class="h-display center">
+          Seis estéticas <em>para encontrar la tuya.</em>
+        </h2>
+      </header>
+
+      <div class="styles__grid">
+
+        <article class="style-card reveal">
+          <div class="style-card__img" style="background-image:url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80')"></div>
+          <div class="style-card__info">
+            <span class="eyebrow">01</span>
+            <h3>Clásica elegante</h3>
+            <p>Serif refinadas, blancos cálidos y detalles dorados. Atemporal.</p>
+          </div>
+        </article>
+
+        <article class="style-card reveal">
+          <div class="style-card__img" style="background-image:url('https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=900&q=80')"></div>
+          <div class="style-card__info">
+            <span class="eyebrow">02</span>
+            <h3>Viñedo romántico</h3>
+            <p>Vino tinto, verde olivo y texturas de vid. Nuestra firma tarijeña.</p>
+          </div>
+        </article>
+
+        <article class="style-card reveal">
+          <div class="style-card__img" style="background-image:url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80')"></div>
+          <div class="style-card__info">
+            <span class="eyebrow">03</span>
+            <h3>Minimalista moderna</h3>
+            <p>Tipografía pura, mucho espacio en blanco y líneas finas.</p>
+          </div>
+        </article>
+
+        <article class="style-card reveal">
+          <div class="style-card__img" style="background-image:url('https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=80')"></div>
+          <div class="style-card__info">
+            <span class="eyebrow">04</span>
+            <h3>Jardín natural</h3>
+            <p>Follaje, flores frescas y colores tierra. Fresco y luminoso.</p>
+          </div>
+        </article>
+
+        <article class="style-card reveal">
+          <div class="style-card__img" style="background-image:url('https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=900&q=80')"></div>
+          <div class="style-card__info">
+            <span class="eyebrow">05</span>
+            <h3>Luxury wedding</h3>
+            <p>Champagne, terciopelos visuales y una estética editorial de alta gama.</p>
+          </div>
+        </article>
+
+        <article class="style-card reveal">
+          <div class="style-card__img" style="background-image:url('https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80')"></div>
+          <div class="style-card__info">
+            <span class="eyebrow">06</span>
+            <h3>Boho chic</h3>
+            <p>Tonos cálidos, pampas y un aire libre, relajado y artesanal.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       SECCIÓN — Para Wedding Planners
+       ============================================ -->
+  <section class="planner">
+    <div class="container two-col">
+      <div class="planner__media reveal">
+        <div class="planner__frame">
+          <!-- Reemplazar imagen: escritorio, planificación o detalle profesional -->
+          <img src="https://images.unsplash.com/photo-1525772764200-be829a350797?auto=format&fit=crop&w=1400&q=80" alt="Wedding planner en escritorio con planificación de boda" />
+        </div>
+      </div>
+
+      <div class="planner__text reveal">
+        <span class="eyebrow">Para wedding planners</span>
+        <h2 class="h-display">
+          Un servicio pensado para <em>elevar la experiencia de tus clientes.</em>
+        </h2>
+        <p>
+          Si organizas bodas, este producto se integra de forma natural a tus paquetes,
+          aportando una capa premium y generando una nueva fuente de ingresos.
+        </p>
+        <p class="muted">
+          Ofrecerle a tus novios una invitación web de autor los hace sentir
+          acompañados desde el primer mensaje. Y te diferencia de cualquier otra organizadora.
+        </p>
+        <a href="#contacto" class="btn btn--dark">Conversemos como colegas</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       SECCIÓN — FAQ
+       ============================================ -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <header class="section-head">
+        <span class="eyebrow">Preguntas frecuentes</span>
+        <h2 class="h-display center">Todo lo que <em>suelen preguntarnos.</em></h2>
+      </header>
+
+      <div class="faq__list">
+        <details class="faq__item">
+          <summary>¿La invitación es una página web real?</summary>
+          <p>Sí. Recibes un enlace único (tipo tuboda.com/novios) que funciona como una mini web privada para tu evento, con todas las secciones activas.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿Funciona bien en celular?</summary>
+          <p>Por supuesto. Está diseñada primero para celular, porque la mayoría de tus invitados la abrirá desde WhatsApp en su teléfono.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿Puedo personalizar colores, tipografías y fotos?</summary>
+          <p>Sí. La paleta, la tipografía, las fotos y los íconos se adaptan al estilo de tu boda. Esa es justamente la diferencia de un atelier.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿Cómo confirman asistencia los invitados?</summary>
+          <p>Según el paquete: por un botón directo a WhatsApp o por un formulario RSVP integrado que guarda las respuestas en tu panel.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿Puedo tener una lista de invitados con pases y mesas?</summary>
+          <p>Sí, en el paquete Signature. Cada invitado recibe un enlace personalizado con su nombre, número de pases y mesa asignada.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿Se puede incluir el mapa del lugar?</summary>
+          <p>Sí, integramos Google Maps con un botón para abrir la ubicación directa en el celular del invitado.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿Cuánto tiempo toma la entrega?</summary>
+          <p>En promedio entre 7 y 15 días hábiles desde que recibimos toda la información. Paquetes Signature pueden requerir un poco más.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿Puedo usar un dominio propio?</summary>
+          <p>Sí. Si tienes o quieres comprar tu propio dominio personalizado, lo conectamos a tu invitación sin costo adicional del servicio.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       CTA FINAL — Cierre comercial
+       ============================================ -->
+  <section class="cta-final" id="contacto">
+    <div class="cta-final__bg" aria-hidden="true">
+      <!-- Reemplazar imagen: boda al atardecer o viñedo -->
+      <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1800&q=80" alt="" />
+      <div class="cta-final__overlay"></div>
+    </div>
+
+    <div class="container cta-final__content">
+      <span class="eyebrow light">Última parada antes del sí</span>
+      <h2 class="h-display center light">
+        Haz que tus invitados <em>vivan la boda</em><br/>
+        desde el primer mensaje.
+      </h2>
+      <p class="cta-final__sub">
+        Escríbenos por WhatsApp y te enviamos una propuesta personalizada para tu evento.
+      </p>
+      <a href="#" class="btn btn--gold btn--lg" id="waMain">Solicitar propuesta por WhatsApp</a>
+      <p class="cta-final__contact">
+        O escríbenos a <a href="mailto:hola@nicolemarquez.com">hola@nicolemarquez.com</a>
+      </p>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="foot">
+    <div class="container foot__inner">
+      <div class="foot__brand">
+        <span class="foot__monogram">NM</span>
+        <p class="foot__name">Nicole Márquez · Atelier</p>
+        <p class="foot__tag">Wedding Planner &amp; Invitaciones de Autor</p>
+      </div>
+
+      <div class="foot__col">
+        <h4>Servicio</h4>
+        <a href="#experiencia">La experiencia</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#paquetes">Paquetes</a>
+        <a href="#estilos">Estilos</a>
+      </div>
+
+      <div class="foot__col">
+        <h4>Contacto</h4>
+        <a href="#" id="waFoot">WhatsApp</a>
+        <a href="mailto:hola@nicolemarquez.com">hola@nicolemarquez.com</a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+        <p class="muted small">Tarija · Bolivia</p>
+      </div>
+    </div>
+
+    <div class="foot__bottom">
+      <div class="container foot__bottom-inner">
+        <small>© <span id="year"></span> Nicole Márquez. Todos los derechos reservados.</small>
+        <small>Hecho con cariño en Tarija.</small>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ============================================
+       BOTÓN FLOTANTE WHATSAPP
+       ============================================ -->
+  <a href="#" class="wa-float" id="waFloat" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+      <path d="M16 3C9 3 3.5 8.5 3.5 15.5c0 2.4.7 4.7 1.9 6.7L3 29l7-1.8c1.9 1 4 1.6 6.1 1.6 7 0 12.5-5.5 12.5-12.5S23 3 16 3zm0 22.7c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4c-1-1.7-1.6-3.6-1.6-5.5 0-5.6 4.6-10.2 10.2-10.2s10.2 4.6 10.2 10.2S21.6 25.7 16 25.7zm5.9-7.7c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-.9-.8-1.6-1.9-1.8-2.2s0-.5.1-.6c.1-.1.3-.4.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1.1 1.1-1.1 2.6s1.1 3 1.2 3.2c.2.2 2.2 3.4 5.3 4.7 2.6 1 3.1.8 3.7.8.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.3.2-1.5-.1-.1-.3-.2-.5-.3z"/>
+    </svg>
+  </a>
+
+
+  <!-- ============ SCRIPTS ============ -->
+  <script src="script.js"></script>
+</body>
+</html>
